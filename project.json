@@ -1,0 +1,255 @@
+{
+  "format": 1,
+  "name": "Semáforo com pedestre",
+  "license": "CERN-OHL-P-2.0",
+  "author": "3D New Era AI",
+  "firmware": "crossing.hex",
+  "source": "crossing.c",
+  "repository": "leandrodaf/semaforo-com-pedestre",
+  "parts": [
+    {
+      "id": "R1",
+      "kind": "resistor",
+      "ohms": 220.0,
+      "legs": [
+        "f3",
+        "e3"
+      ]
+    },
+    {
+      "id": "D1",
+      "kind": "led",
+      "color": "red",
+      "legs": [
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "id": "R2",
+      "kind": "resistor",
+      "ohms": 220.0,
+      "legs": [
+        "f6",
+        "e6"
+      ]
+    },
+    {
+      "id": "D2",
+      "kind": "led",
+      "color": "yellow",
+      "legs": [
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "R3",
+      "kind": "resistor",
+      "ohms": 220.0,
+      "legs": [
+        "f9",
+        "e9"
+      ]
+    },
+    {
+      "id": "D3",
+      "kind": "led",
+      "color": "green",
+      "legs": [
+        "c9",
+        "c10"
+      ]
+    },
+    {
+      "id": "R4",
+      "kind": "resistor",
+      "ohms": 220.0,
+      "legs": [
+        "f13",
+        "e13"
+      ]
+    },
+    {
+      "id": "D4",
+      "kind": "led",
+      "color": "red",
+      "legs": [
+        "c13",
+        "c14"
+      ]
+    },
+    {
+      "id": "R5",
+      "kind": "resistor",
+      "ohms": 220.0,
+      "legs": [
+        "f16",
+        "e16"
+      ]
+    },
+    {
+      "id": "D5",
+      "kind": "led",
+      "color": "green",
+      "legs": [
+        "c16",
+        "c17"
+      ]
+    },
+    {
+      "id": "B1",
+      "kind": "buzzer",
+      "legs": [
+        "c20",
+        "c23"
+      ]
+    },
+    {
+      "id": "S1",
+      "kind": "button",
+      "legs": [
+        "f26",
+        "e26"
+      ]
+    },
+    {
+      "id": "R6",
+      "kind": "light_sensor",
+      "light": 0.8,
+      "legs": [
+        "h30",
+        "h29"
+      ]
+    },
+    {
+      "id": "R7",
+      "kind": "resistor",
+      "ohms": 10000.0,
+      "legs": [
+        "f29",
+        "e29"
+      ]
+    },
+    {
+      "id": "PX1",
+      "kind": "ws2812",
+      "legs": [
+        "h2",
+        "h3",
+        "h4"
+      ],
+      "stand": [
+        100.0,
+        74.9000015258789
+      ]
+    }
+  ],
+  "wires": [
+    {
+      "from": "D2",
+      "to": "j3",
+      "color": "#e8752f"
+    },
+    {
+      "from": "a4",
+      "to": "B-4",
+      "color": "#2b2d31"
+    },
+    {
+      "from": "D3",
+      "to": "j6",
+      "color": "#e0a526"
+    },
+    {
+      "from": "a7",
+      "to": "B-7",
+      "color": "#2b2d31"
+    },
+    {
+      "from": "D4",
+      "to": "j9",
+      "color": "#3aa861"
+    },
+    {
+      "from": "a10",
+      "to": "B-10",
+      "color": "#2b2d31"
+    },
+    {
+      "from": "D5",
+      "to": "j13",
+      "color": "#e36aa0"
+    },
+    {
+      "from": "a14",
+      "to": "B-14",
+      "color": "#2b2d31"
+    },
+    {
+      "from": "D6",
+      "to": "j16",
+      "color": "#2fb3b8"
+    },
+    {
+      "from": "a17",
+      "to": "B-17",
+      "color": "#2b2d31"
+    },
+    {
+      "from": "D7",
+      "to": "j20",
+      "color": "#b45bd0"
+    },
+    {
+      "from": "a23",
+      "to": "B-23",
+      "color": "#2b2d31"
+    },
+    {
+      "from": "D8",
+      "to": "j26",
+      "color": "#3f7fd9"
+    },
+    {
+      "from": "a26",
+      "to": "B-26",
+      "color": "#2b2d31"
+    },
+    {
+      "from": "D9",
+      "to": "j29",
+      "color": "#e0a526"
+    },
+    {
+      "from": "a29",
+      "to": "B-29",
+      "color": "#2b2d31"
+    },
+    {
+      "from": "T+29",
+      "to": "j30",
+      "color": "#d83a34"
+    },
+    {
+      "from": "GND",
+      "to": "B-1",
+      "color": "#2b2d31"
+    },
+    {
+      "from": "5V",
+      "to": "B+2",
+      "color": "#d83a34"
+    },
+    {
+      "from": "f20",
+      "to": "e20",
+      "color": "#b45bd0"
+    },
+    {
+      "from": "T+30",
+      "to": "B+30",
+      "color": "#d83a34"
+    }
+  ]
+}
